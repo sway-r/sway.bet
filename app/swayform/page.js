@@ -1,13 +1,13 @@
 import Link from "next/link";
 
 export const metadata = {
-  title: "SwayForm Robotics — Swayam Rathod",
+  title: "SwayForm — Swayam Rathod",
 };
 
 export default function SwayForm() {
   return (
     <div className="shell">
-      <p className="eyebrow">SwayForm Robotics</p>
+      <p className="eyebrow">SwayForm</p>
       <h1>Why I built SwayForm</h1>
       <p className="lede">
         Students hear about AI and robotics constantly, but most never get
@@ -27,11 +27,9 @@ export default function SwayForm() {
       </p>
 
       <p>
-        SwayForm Robotics is an educational humanoid robotics platform built
-        for high schools and community colleges. Every unit is a 21-DOF
-        humanoid robot running Linux and ROS 2 on an onboard Raspberry Pi,
-        paired with a free curriculum and guided labs so students can go
-        straight from unboxing to writing real code on real hardware.
+        I founded SwayForm to bring hands-on robotics and AI to middle and high
+        schools. Students write Python in guided labs and see their code
+        move a simulated humanoid or a physical classroom robot.
       </p>
 
       <blockquote>
@@ -51,16 +49,10 @@ export default function SwayForm() {
 
       <h2>What it is</h2>
       <p>
-        Every robot runs real ROS 2 and Python on physical hardware, not a
-        simulator. The curriculum currently covers 10 guided labs and is
-        expanding to 40 across four levels, plus five demo programs (Wave,
-        Handshake, Pick and Place, Rock Paper Scissors, and Interactive
-        Exchange) so students can see results early and keep building from
-        there. Student code goes through automated checks and instructor
-        review before it ever runs on the robot, and everything (control,
-        perception, all of it) runs locally on the robot itself. No
-        internet required, no cloud dependency, no invisible infrastructure
-        standing between a student and their work.
+        Students use the online learning portal to work through labs and
+        practice in simulation. For a physical run, their code goes through
+        automated checks and teacher approval before the onboard Raspberry
+        Pi executes it using ROS 2.
       </p>
 
       <p>
@@ -71,8 +63,8 @@ export default function SwayForm() {
 
       <div>
         <span className="pill">ROS 2 + Python</span>
-        <span className="pill">21-DOF humanoid</span>
-        <span className="pill">Runs fully offline</span>
+        <span className="pill">Upper-body humanoid</span>
+        <span className="pill">Classroom simulation</span>
         <span className="pill">Built for classrooms</span>
       </div>
 
@@ -88,9 +80,9 @@ export default function SwayForm() {
       </p>
 
       <p>
-        SwayForm Robotics is registered as an LLC in Georgia, and is
-        currently open for pilot interest, with commercial availability
-        targeted for Fall 2027.
+        I registered SwayForm LLC in Georgia in July 2026. Our free
+        eight-week pilot gives schools access to the learning portal and
+        simulation.
       </p>
 
       <a

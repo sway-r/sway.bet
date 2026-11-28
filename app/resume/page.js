@@ -70,7 +70,7 @@ export default function Resume() {
       <div className="resume-entry">
         <div className="resume-entry-head">
           <div className="resume-entry-title">
-            Associate of Science in Physics — GPA 3.62/4.0
+            Bachelor of Science in Physics — GPA 3.62/4.0
           </div>
           <div className="resume-entry-date">Expected Dec 2028</div>
         </div>
@@ -92,18 +92,16 @@ export default function Resume() {
           <div className="resume-entry-title">
             Humanoid Robot for Dynamic Motion &amp; AI Control
           </div>
-          <div className="resume-entry-date">Apr 2025 – Dec 2025</div>
+          <div className="resume-entry-date">Apr 2025 – Present</div>
         </div>
         <ul>
           <li>
-            Developing a 4&apos;5&quot; humanoid robot capable of balanced
-            bipedal walking using torque-controlled servos and IMU-based
-            feedback for pitch and roll correction.
+            Designed the mechanical structure and electronics of a humanoid robot,
+            with stable bipedal walking as a long-term goal.
           </li>
           <li>
-            Engineered a ROS 2 architecture integrating real-time motion
-            control, local LLM interpretation, and sensor-driven adaptation,
-            achieving consistent gait stability over 95% of test cycles.
+            Built ROS 2 motion software and experimented with IMU feedback
+            and local language-model interpretation.
           </li>
         </ul>
       </div>
@@ -112,7 +110,6 @@ export default function Resume() {
           <div className="resume-entry-title">
             Robotic Arm Mounted on a Four-Wheeled Mobile Platform
           </div>
-          <div className="resume-entry-date">Dec 2025 – May 2025</div>
         </div>
         <ul>
           <li>
@@ -131,7 +128,7 @@ export default function Resume() {
       <div className="resume-entry">
         <div className="resume-entry-head">
           <div className="resume-entry-title">
-            Founder &amp; President, Engineering Club
+            Co-Founder &amp; President, Engineering Club
           </div>
           <div className="resume-entry-date">Jan – May 2026</div>
         </div>

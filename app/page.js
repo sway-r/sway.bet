@@ -26,10 +26,10 @@ export default function Home() {
         </div>
 
         <p className="lede">
-          I go by Sway. I&apos;m pursuing my Associate of Science in Physics
+          I go by Sway. I&apos;m pursuing my Bachelor of Science in Physics
           at Georgia State University with a strong background in
           mechanical engineering and robotics. I build humanoid robots, and
-          I founded SwayForm Robotics to get hands-on robotics into
+          I founded SwayForm to get hands-on robotics into
           classrooms.
         </p>
 
@@ -38,7 +38,7 @@ export default function Home() {
           things, breaking them, figuring out why they failed, and
           rebuilding them better. My biggest project is Spookey, an
           independently designed humanoid robot. I spent my freshman year of
-          college at Gwinnett Technical College (2025–2026), where I founded
+          college at Gwinnett Technical College (2025–2026), where I co-founded
           and led the Engineering Club, and I&apos;m continuing my degree at
           Georgia State University, expected to graduate December 2028.
         </p>
@@ -60,7 +60,7 @@ export default function Home() {
           </div>
         </Link>
         <Link href="/swayform" className="card">
-          <div className="card-title">SwayForm Robotics</div>
+          <div className="card-title">SwayForm</div>
           <div className="card-desc">
             Why I built it, what it does, and what it&apos;s for.
           </div>

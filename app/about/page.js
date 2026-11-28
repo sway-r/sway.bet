@@ -44,7 +44,7 @@ export default function About() {
       </p>
 
       <p>
-        I&apos;m pursuing my Associate of Science in Physics at Georgia
+        I&apos;m pursuing my Bachelor of Science in Physics at Georgia
         State University, and most of my hands-on background is in mechanical
         engineering, robotics, and building systems from the ground up. A
         lot of what I know comes from learning by actually making things,
@@ -54,14 +54,14 @@ export default function About() {
       </p>
 
       <p>
-        I graduated high school as valedictorian and was recognized as an
-        SAT Star Student, and I&apos;ve kept building on that through
+        I graduated from Miller Grove High School in 2025 as a Georgia Scholar
+        and STAR Student, and I&apos;ve kept building on that through
         college, independent projects, and leadership roles since.
       </p>
 
       <p>
         I started college at Gwinnett Technical College in fall 2025. During
-        that year I founded the Engineering Club on campus and served as its
+        that year I co-founded the Engineering Club on campus and served as its
         president, helping organize students across mechanical, electrical,
         and programming work and helping members go from little or no
         robotics experience to designing and testing their own prototypes.
@@ -81,7 +81,7 @@ export default function About() {
       </p>
 
       <p>
-        Alongside school, I founded SwayForm Robotics, focused on getting
+        Alongside school, I founded SwayForm, focused on getting
         real, hands-on robotics into classrooms instead of leaving robotics
         as something students only read about. More on the reasoning behind
         it on the{" "}
@@ -112,18 +112,18 @@ export default function About() {
       <ul className="timeline">
         <li>
           <div className="when">Expected Dec 2028</div>
-          <div className="what">Associate of Science in Physics — GPA 3.62/4.0</div>
+          <div className="what">Bachelor of Science in Physics — GPA 3.62/4.0</div>
           <div className="where">Georgia State University</div>
         </li>
         <li>
           <div className="when">April 2026 – Present</div>
-          <div className="what">Founder, SwayForm Robotics</div>
+          <div className="what">Founder, SwayForm</div>
           <div className="where">Independent</div>
         </li>
         <li>
           <div className="when">Jan – May 2026</div>
           <div className="what">
-            Founder &amp; President, Engineering Club
+            Co-Founder &amp; President, Engineering Club
           </div>
           <div className="where">Gwinnett Technical College</div>
         </li>
@@ -135,9 +135,9 @@ export default function About() {
         <li>
           <div className="when">2025</div>
           <div className="what">
-            Graduated Valedictorian — recognized as an SAT Star Student
+            Georgia Scholar and STAR Student
           </div>
-          <div className="where">High School</div>
+          <div className="where">Miller Grove High School</div>
         </li>
       </ul>
     </div>
