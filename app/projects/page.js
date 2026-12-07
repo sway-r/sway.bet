@@ -1,5 +1,6 @@
 export const metadata = {
   title: "Projects — Swayam Rathod",
+  alternates: { canonical: "/projects" },
 };
 
 export default function Projects() {

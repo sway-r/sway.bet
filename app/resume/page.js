@@ -1,5 +1,6 @@
 export const metadata = {
   title: "Resume — Swayam Rathod",
+  alternates: { canonical: "/resume" },
 };
 
 const skills = [

@@ -1,13 +1,26 @@
 import Image from "next/image";
 import Link from "next/link";
+import { SITE_URL, jsonLdScript } from "@/lib/person";
+
+const profilePageJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  url: `${SITE_URL}/`,
+  mainEntity: { "@id": `${SITE_URL}/#person` },
+};
 
 export const metadata = {
   title: "Swayam Rathod",
+  alternates: { canonical: "/" },
 };
 
 export default function Home() {
   return (
     <div className="shell">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={jsonLdScript(profilePageJsonLd)}
+      />
       <div className="hero-panel">
         <div className="hero-row">
           <Image

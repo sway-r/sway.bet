@@ -460,6 +460,12 @@ blockquote {
   flex-wrap: wrap;
 }
 
+.site-footer .footer-links {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
 .site-footer a {
   color: var(--text-muted);
 }

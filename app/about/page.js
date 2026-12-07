@@ -3,6 +3,7 @@ import Link from "next/link";
 
 export const metadata = {
   title: "About — Swayam Rathod",
+  alternates: { canonical: "/about" },
 };
 
 const skills = [

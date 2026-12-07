@@ -2,6 +2,7 @@ import Link from "next/link";
 
 export const metadata = {
   title: "SwayForm — Swayam Rathod",
+  alternates: { canonical: "/swayform" },
 };
 
 export default function SwayForm() {
