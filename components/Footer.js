@@ -14,6 +14,9 @@ export default function Footer() {
           <a href={PROFILES.github} target="_blank" rel="me noopener noreferrer">
             GitHub
           </a>
+          <a href={PROFILES.instagram} target="_blank" rel="me noopener noreferrer">
+            Instagram
+          </a>
           <a href={PROFILES.swayform} target="_blank" rel="noopener noreferrer">
             SwayForm
           </a>
