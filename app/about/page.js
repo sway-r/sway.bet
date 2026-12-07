@@ -55,8 +55,8 @@ export default function About() {
       </p>
 
       <p>
-        I graduated from Miller Grove High School in 2025 as a Georgia Scholar
-        and STAR Student, and I&apos;ve kept building on that through
+        I graduated from Miller Grove High School in 2025 as a Georgia Scholar,
+        and I&apos;ve kept building on that through
         college, independent projects, and leadership roles since.
       </p>
 
@@ -136,7 +136,7 @@ export default function About() {
         <li>
           <div className="when">2025</div>
           <div className="what">
-            Georgia Scholar and STAR Student
+            Georgia Scholar
           </div>
           <div className="where">Miller Grove High School</div>
         </li>
