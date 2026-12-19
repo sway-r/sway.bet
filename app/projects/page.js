@@ -65,6 +65,15 @@ export default function Projects() {
         forced me to learn them.
       </p>
 
+      <Photo
+        src="/swayam-with-spookey.jpg"
+        alt="Swayam Rathod giving two thumbs up next to Spookey, the white humanoid robot, at a showcase table with laptops"
+        width={944}
+        height={1440}
+        caption="Me with Spookey at a showcase."
+        narrow
+      />
+
       <h2>How I approach it</h2>
       <p>
         I don&apos;t need to already know how to build something before
