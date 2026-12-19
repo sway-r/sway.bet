@@ -123,8 +123,8 @@ export default function Home() {
             <li>
               <span>Studying</span>
               <span>
-                B.S. in Physics at Georgia State University, expected
-                December 2028
+                Physics at Georgia State University. Expected transfer to
+                Georgia Tech in Fall 2027, graduating December 2028
               </span>
             </li>
             <li>

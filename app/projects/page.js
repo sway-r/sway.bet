@@ -12,17 +12,17 @@ export default function Projects() {
         <p className="eyebrow">Projects</p>
         <h1>Spookey — a humanoid robot, built solo</h1>
         <p className="lede">
-          My biggest project so far: an independently designed humanoid robot,
-          started in April 2025 to understand what it actually takes to build
-          a humanoid, not just study robotics in isolated pieces.
+          My biggest solo project: an independently designed humanoid robot,
+          built from January 2025 to April 2026 to understand what it actually
+          takes to build a humanoid, not just study robotics in isolated
+          pieces.
         </p>
       </header>
       <div className="page-body">
         <p>
           Spookey is a roughly 4.5-foot humanoid platform with articulated
-          joints, built with the long-term goal of stable bipedal movement
-          using sensor feedback for balance and motion correction. I&apos;ve
-          worked on the mechanical structure, CAD, 3D-printed components,
+          joints, designed for stable bipedal movement using sensor feedback
+          for balance and motion correction. I worked on the mechanical structure, CAD, 3D-printed components,
           electronics, power distribution, wiring, motor and servo control,
           sensors, software architecture, AI, and motion systems myself.
         </p>
@@ -49,9 +49,9 @@ export default function Projects() {
         <p>
           The software is built around ROS 2, with the system split into
           separate nodes for motion, sensing, behaviors, and higher-level
-          control, so the robot can eventually perceive its surroundings,
-          interpret commands, and respond through physical movement.
-          I&apos;ve experimented with Raspberry Pi-based computing, servo and
+          control, so the robot could perceive its surroundings, interpret
+          commands, and respond through physical movement. I experimented
+          with Raspberry Pi-based computing, servo and
           motor control, IMU feedback, computer vision, and local AI /
           language-model interpretation as part of the control stack.
         </p>
@@ -80,7 +80,7 @@ export default function Projects() {
         <p>
           I don&apos;t need to already know how to build something before
           starting it. I learn the concepts required to make it work, apply
-          them, find the problems, and iterate. That&apos;s been the process
+          them, find the problems, and iterate. That was the process
           for basically every part of Spookey, and it&apos;s how I approach
           engineering in general.
         </p>

@@ -115,7 +115,17 @@ export default function About() {
         <ul className="timeline">
           <li>
             <div className="when">Expected Dec 2028</div>
+            <div className="what">Bachelor of Science in Physics</div>
+            <div className="where">Georgia Institute of Technology</div>
+          </li>
+          <li>
+            <div className="when">Expected transfer Fall 2027</div>
             <div className="what">Bachelor of Science in Physics — GPA 3.62/4.0</div>
+            <div className="where">Georgia State University</div>
+          </li>
+          <li>
+            <div className="when">Sep 2026 – Present</div>
+            <div className="what">Mechatronics Head, Robotics Club</div>
             <div className="where">Georgia State University</div>
           </li>
           <li>
