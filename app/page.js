@@ -138,7 +138,7 @@ export default function Home() {
             <li>
               <span>Before</span>
               <span>
-                Co-founded and led the Engineering Club at Gwinnett
+                Founded and led the Engineering Club at Gwinnett
                 Technical College
               </span>
             </li>

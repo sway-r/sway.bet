@@ -64,7 +64,7 @@ export default function About() {
 
         <p>
           I started college at Gwinnett Technical College in fall 2025. During
-          that year I co-founded the Engineering Club on campus and served as its
+          that year I founded the Engineering Club on campus and served as its
           president, helping organize students across mechanical, electrical,
           and programming work and helping members go from little or no
           robotics experience to designing and testing their own prototypes.
@@ -136,7 +136,7 @@ export default function About() {
           <li>
             <div className="when">Jan – May 2026</div>
             <div className="what">
-              Co-Founder &amp; President, Engineering Club
+              Founder &amp; President, Engineering Club
             </div>
             <div className="where">Gwinnett Technical College</div>
           </li>
