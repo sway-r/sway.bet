@@ -1,8 +1,8 @@
 import Image from "next/image";
 
-export default function Photo({ src, alt, width, height, caption }) {
+export default function Photo({ src, alt, width, height, caption, narrow }) {
   return (
-    <figure className="photo">
+    <figure className={narrow ? "photo narrow" : "photo"}>
       <Image
         src={src}
         alt={alt}

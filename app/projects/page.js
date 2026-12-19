@@ -1,3 +1,5 @@
+import Photo from "@/components/Photo";
+
 export const metadata = {
   title: "Projects — Swayam Rathod",
   alternates: { canonical: "/projects" },
@@ -22,6 +24,15 @@ export default function Projects() {
         electronics, power distribution, wiring, motor and servo control,
         sensors, software architecture, AI, and motion systems myself.
       </p>
+
+      <Photo
+        src="/spookey-workshop.jpg"
+        alt="Spookey, a white 3D-printed humanoid robot with SPOOKEY on its chest and exposed servos at the neck, hips and knees, standing in front of a desk"
+        width={800}
+        height={1686}
+        caption="Spookey at my desk, with the CAD and code it runs on behind it."
+        narrow
+      />
 
       <div>
         <span className="pill">ROS 2</span>
@@ -54,6 +65,15 @@ export default function Projects() {
         forced me to learn them.
       </p>
 
+      <Photo
+        src="/swayam-with-spookey.jpg"
+        alt="Swayam Rathod giving two thumbs up next to Spookey, the white humanoid robot, at a showcase table with laptops"
+        width={944}
+        height={1440}
+        caption="Me with Spookey at a showcase."
+        narrow
+      />
+
       <h2>How I approach it</h2>
       <p>
         I don&apos;t need to already know how to build something before
@@ -62,6 +82,32 @@ export default function Projects() {
         for basically every part of Spookey, and it&apos;s how I approach
         engineering in general.
       </p>
+
+      <Photo
+        src="/spookey-blue-showcase.jpg"
+        alt="Spookey standing beside a table with two laptops, the blue robot Blue and two small 3D-printed figures, with its control electronics on a chair"
+        width={1600}
+        height={901}
+        caption="Spookey and Blue set up at a showcase, with Spookey's electronics on the chair."
+      />
+
+      <h2>Blue — a desk companion robot</h2>
+      <p>
+        Blue is a small, friendly robot I designed and 3D printed: a
+        rounded body with white eyes and speaker grilles in the chest. It
+        talks with you through a Python voice assistant I wrote, with a
+        polite, slightly playful personality. Where Spookey is about
+        movement and balance, Blue is about conversation and character.
+      </p>
+
+      <Photo
+        src="/blue-robot.jpg"
+        alt="Blue, a light blue 3D-printed robot with a round head, white eyes and speaker grilles, next to a laptop showing a chat with it"
+        width={1000}
+        height={1250}
+        caption="Blue, with its conversation running on the laptop beside it."
+        narrow
+      />
 
       <h2>Other work</h2>
       <p>
