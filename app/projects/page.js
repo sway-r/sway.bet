@@ -109,6 +109,24 @@ export default function Projects() {
         narrow
       />
 
+      <h2>Jarvis — where it started</h2>
+      <p>
+        Jarvis was my first robot: a black 3D-printed humanoid with red
+        lit eyes, planned out in sketches taped to the wall above my desk.
+        It&apos;s where I first put CAD, printing and electronics together
+        into one machine, and the lessons from it fed straight into
+        Spookey.
+      </p>
+
+      <Photo
+        src="/jarvis.jpg"
+        alt="Jarvis, a black 3D-printed humanoid robot with glowing red eyes, standing on a desk in front of a wall with design sketches"
+        width={800}
+        height={1057}
+        caption="Jarvis, my first robot."
+        narrow
+      />
+
       <h2>Other work</h2>
       <p>
         I&apos;ve also worked on a robotic arm mounted to a four-wheeled
