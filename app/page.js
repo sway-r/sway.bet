@@ -112,8 +112,8 @@ export default function Home() {
           <p className="eyebrow">Physics · Robotics · AI</p>
           <h1 className="home-name">Swayam Rathod</h1>
           <p className="home-tagline">
-            I build humanoid robots. I founded SwayForm to get hands-on
-            robotics into classrooms.
+            I founded SwayForm to get hands-on robotics into classrooms.
+            Before that, I built a humanoid robot on my own.
           </p>
           <p className="home-intro">
             I go by Sway. I learn by making things, breaking them, figuring
@@ -128,12 +128,12 @@ export default function Home() {
               </span>
             </li>
             <li>
-              <span>Building</span>
-              <span>Spookey, a humanoid robot, solo since April 2025</span>
-            </li>
-            <li>
               <span>Running</span>
               <span>SwayForm, the company I founded in 2026</span>
+            </li>
+            <li>
+              <span>Built</span>
+              <span>Spookey, a humanoid robot I designed and built solo</span>
             </li>
             <li>
               <span>Before</span>
@@ -167,34 +167,7 @@ export default function Home() {
       <section className="work" id="work">
         <div className="work-head">
           <div>
-            <p className="work-kicker">01 · Humanoid robot, built solo</p>
-            <h2 className="work-title">Spookey</h2>
-          </div>
-          <div className="work-desc">
-            <p>
-              A roughly 4.5-foot humanoid I designed and built myself. I did
-              the frame, the 3D-printed shell, the custom circuit boards, the
-              wiring and the ROS 2 software. The long-term goal is stable
-              walking on two legs.
-            </p>
-            <div className="work-tags">
-              <span className="pill">ROS 2</span>
-              <span className="pill">Raspberry Pi</span>
-              <span className="pill">Custom PCBs (KiCad)</span>
-              <span className="pill">3D Printing</span>
-            </div>
-            <Link className="more-link" href="/projects">
-              How I built Spookey →
-            </Link>
-          </div>
-        </div>
-        <Strip photos={spookeyPhotos} />
-      </section>
-
-      <section className="work">
-        <div className="work-head">
-          <div>
-            <p className="work-kicker">02 · Robotics for classrooms</p>
+            <p className="work-kicker">01 · Robotics for classrooms</p>
             <h2 className="work-title">SwayForm</h2>
           </div>
           <div className="work-desc">
@@ -217,6 +190,33 @@ export default function Home() {
         <Strip photos={swayformPhotos} />
       </section>
 
+      <section className="work">
+        <div className="work-head">
+          <div>
+            <p className="work-kicker">02 · Humanoid robot, built solo</p>
+            <h2 className="work-title">Spookey</h2>
+          </div>
+          <div className="work-desc">
+            <p>
+              A roughly 4.5-foot humanoid I designed and built myself. I did
+              the frame, the 3D-printed shell, the custom circuit boards, the
+              wiring and the ROS 2 software. Building it taught me firsthand
+              what it takes to get a robot to move, sense and respond.
+            </p>
+            <div className="work-tags">
+              <span className="pill">ROS 2</span>
+              <span className="pill">Raspberry Pi</span>
+              <span className="pill">Custom PCBs (KiCad)</span>
+              <span className="pill">3D Printing</span>
+            </div>
+            <Link className="more-link" href="/projects">
+              How I built Spookey →
+            </Link>
+          </div>
+        </div>
+        <Strip photos={spookeyPhotos} />
+      </section>
+
       <section className="work work-split">
         <figure className="work-split-photo">
           <Image
@@ -233,7 +233,7 @@ export default function Home() {
           <p>
             A small, friendly robot I designed and 3D printed. It talks with
             you through a Python voice assistant I wrote, with a polite,
-            slightly playful personality. Spookey is about movement and
+            slightly playful personality. Spookey was about movement and
             balance. Blue is about conversation and character.
           </p>
           <div className="work-tags">
