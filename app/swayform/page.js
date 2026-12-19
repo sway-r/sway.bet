@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Photo from "@/components/Photo";
 
 export const metadata = {
   title: "SwayForm — Swayam Rathod",
@@ -15,6 +16,14 @@ export default function SwayForm() {
         to build, program, troubleshoot, and understand a real robotic
         system before college. I started SwayForm to close that gap.
       </p>
+
+      <Photo
+        src="/s2-classroom.jpg"
+        alt="The white S2 humanoid robot on a cart in front of a classroom screen showing a coding puzzle"
+        width={1319}
+        height={1274}
+        caption="S2, the SwayForm classroom robot, at a school demo."
+      />
 
       <p>
         Building{" "}
@@ -56,6 +65,14 @@ export default function SwayForm() {
         Pi executes it using ROS 2.
       </p>
 
+      <Photo
+        src="/portal-wave-lab.jpg"
+        alt="The SwayForm learning portal with a lesson on the left, a code editor on the right and a simulated robot waving below it"
+        width={2000}
+        height={1250}
+        caption="A lab in the learning portal: the lesson, the code editor and the simulation side by side."
+      />
+
       <p>
         I also designed around affordability: replacement 3D-printed parts
         cost under $20, so a classroom robot doesn&apos;t become unusable
@@ -85,6 +102,14 @@ export default function SwayForm() {
         eight-week pilot gives schools access to the learning portal and
         simulation.
       </p>
+
+      <Photo
+        src="/sim-classroom.jpg"
+        alt="A simulated classroom with the S2 robot at a desk in front of a whiteboard that reads Wave Lab"
+        width={2508}
+        height={760}
+        caption="The simulated classroom, where students try their code before it reaches a real robot."
+      />
 
       <p>
         Hypepotamus wrote about SwayForm in December 2026:{" "}

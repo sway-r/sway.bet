@@ -431,6 +431,24 @@ blockquote {
   color: var(--accent);
 }
 
+.photo {
+  margin: 28px 0;
+}
+
+.photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+}
+
+.photo figcaption {
+  margin-top: 8px;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
 .press-list {
   margin-top: 20px;
 }

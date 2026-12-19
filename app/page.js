@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import Photo from "@/components/Photo";
 import { SITE_URL, jsonLdScript } from "@/lib/person";
 
 const profilePageJsonLd = {
@@ -52,7 +53,7 @@ export default function Home() {
       <div className="hero-panel">
         <div className="hero-row">
           <Image
-            src="/swayam.jpg"
+            src="/swayam-rathod.jpg"
             alt="Swayam Rathod"
             width={88}
             height={88}
@@ -113,6 +114,14 @@ export default function Home() {
           </div>
         </Link>
       </div>
+
+      <Photo
+        src="/swayform-team.jpg"
+        alt="Swayam Rathod and two SwayForm teammates standing beside the S2 robot in a classroom"
+        width={646}
+        height={513}
+        caption="Me, in the middle, with the SwayForm team and S2, our classroom robot."
+      />
 
       <h2>In the news</h2>
       <p>

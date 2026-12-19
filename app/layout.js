@@ -22,13 +22,13 @@ export const metadata = {
     description: DESCRIPTION,
     firstName: "Swayam",
     lastName: "Rathod",
-    images: [{ url: "/swayam.jpg", width: 800, height: 800, alt: "Swayam Rathod" }],
+    images: [{ url: "/swayam-rathod.jpg", width: 800, height: 800, alt: "Swayam Rathod" }],
   },
   twitter: {
     card: "summary",
     title: "Swayam Rathod",
     description: DESCRIPTION,
-    images: ["/swayam.jpg"],
+    images: ["/swayam-rathod.jpg"],
   },
 };
 

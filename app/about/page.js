@@ -30,7 +30,7 @@ export default function About() {
   return (
     <div className="shell">
       <Image
-        src="/swayam.jpg"
+        src="/swayam-rathod.jpg"
         alt="Swayam Rathod"
         width={140}
         height={140}
