@@ -443,6 +443,10 @@ blockquote {
   border: 1px solid var(--border);
 }
 
+.photo.narrow {
+  max-width: 360px;
+}
+
 .photo figcaption {
   margin-top: 8px;
   font-size: 13px;
