@@ -94,14 +94,6 @@ export default function About() {
           .
         </p>
 
-        <p>
-          I also run Craftora 3D Design Studio, a small business I started in
-          May 2025 specializing in custom 3D-printed products and creative
-          mechanical designs. I handle the modeling, printing, and client
-          delivery myself. So far that&apos;s meant 20+ original designs and
-          over 100 sales, run independently alongside a full course load.
-        </p>
-
         <h2>Skills</h2>
         <div>
           {skills.map((skill) => (
