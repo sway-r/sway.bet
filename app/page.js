@@ -9,30 +9,64 @@ const profilePageJsonLd = {
   mainEntity: { "@id": `${SITE_URL}/#person` },
 };
 
-const press = [
+const spookeyPhotos = [
   {
-    outlet: "Hypepotamus",
-    detail: "Feature story by Maija Ehlinger · Dec 16, 2026",
-    title:
-      "He Built Robots in High School. Now This GSU Student Wants To Teach More Metro Atlanta Students Robotics In Their Classrooms.",
-    href: "https://www.hypepotamus.com/swayform-robotics-atlanta-startup/",
+    src: "/spookey-workshop.jpg",
+    alt: "Spookey, a white 3D-printed humanoid robot with SPOOKEY on its chest, standing in front of a desk",
+    width: 800,
+    height: 1686,
+    caption: "Spookey at my desk.",
   },
   {
+    src: "/swayam-with-spookey.jpg",
+    alt: "Swayam Rathod giving two thumbs up next to Spookey at a showcase table with laptops",
+    width: 944,
+    height: 1440,
+    caption: "With Spookey at a showcase.",
+  },
+  {
+    src: "/spookey-blue-showcase.jpg",
+    alt: "Spookey standing beside a table with two laptops and the blue robot Blue, with its control electronics on a chair",
+    width: 1600,
+    height: 901,
+    caption: "Spookey and Blue on the showcase table, with Spookey's electronics on the chair.",
+    wide: true,
+  },
+];
+
+const swayformPhotos = [
+  {
+    src: "/s2-classroom.jpg",
+    alt: "The white S2 humanoid robot on a cart in front of a classroom screen showing a coding puzzle",
+    width: 1319,
+    height: 1274,
+    caption: "S2, the SwayForm classroom robot, at a school demo.",
+    wide: true,
+  },
+  {
+    src: "/portal-wave-lab.jpg",
+    alt: "The SwayForm learning portal with a lesson, a code editor and a simulated robot waving",
+    width: 2000,
+    height: 1250,
+    caption: "A lab in the learning portal: lesson, code editor and simulation.",
+    wide: true,
+  },
+];
+
+const alsoShared = [
+  {
     outlet: "Hype Newsletter",
-    detail: "Edition 1250 · Dec 16, 2026",
-    title: "The story went out to Hypepotamus newsletter readers.",
+    detail: "Edition 1250",
     href: "https://www.hypepotamus.com/newsletter-edition-1250-swayform-herowear-proontech/",
   },
   {
     outlet: "Rough Draft Atlanta",
-    detail: "Newsletter · Dec 17, 2026",
-    title: "Shared with readers of the Rough Draft Atlanta newsletter.",
+    detail: "Newsletter, Dec 17",
     href: "https://roughdraftatlanta.com/2026/12/17/trump-vetoes-epstein-bill/#:~:text=This%20GSU%20student%20wants%20to%20teach",
   },
   {
     outlet: "NewsBreak",
-    detail: "Republished · Dec 16, 2026",
-    title: "Carried the Hypepotamus story on its news app.",
+    detail: "Republished, Dec 16",
     href: "https://www.newsbreak.com/news/5073674023162-he-built-robots-in-high-school-now-this-gsu-student-wants-to-teach-more-metro-atlanta-students-robotics-in-their-classrooms",
   },
 ];
@@ -42,101 +76,218 @@ export const metadata = {
   alternates: { canonical: "/" },
 };
 
+function Strip({ photos }) {
+  return (
+    <div className="strip">
+      {photos.map((photo) => (
+        <figure
+          key={photo.src}
+          className={photo.wide ? "wide" : undefined}
+          style={{ "--r": photo.width / photo.height }}
+        >
+          <Image
+            src={photo.src}
+            alt={photo.alt}
+            width={photo.width}
+            height={photo.height}
+            sizes="(max-width: 760px) 100vw, 60vw"
+          />
+          <figcaption>{photo.caption}</figcaption>
+        </figure>
+      ))}
+    </div>
+  );
+}
+
 export default function Home() {
   return (
-    <div className="shell">
+    <div className="shell wide home">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={jsonLdScript(profilePageJsonLd)}
       />
-      <div className="hero-panel">
-        <div className="hero-row">
+
+      <section className="home-hero">
+        <div>
+          <p className="eyebrow">Physics · Robotics · AI</p>
+          <h1 className="home-name">Swayam Rathod</h1>
+          <p className="home-tagline">
+            I build humanoid robots. I founded SwayForm to get hands-on
+            robotics into classrooms.
+          </p>
+          <p className="home-intro">
+            I go by Sway. I learn by making things, breaking them, figuring
+            out why they failed, and rebuilding them better.
+          </p>
+          <ul className="home-facts">
+            <li>
+              <span>Studying</span>
+              <span>
+                B.S. in Physics at Georgia State University, expected
+                December 2028
+              </span>
+            </li>
+            <li>
+              <span>Building</span>
+              <span>Spookey, a humanoid robot, solo since April 2025</span>
+            </li>
+            <li>
+              <span>Running</span>
+              <span>SwayForm, the company I founded in 2026</span>
+            </li>
+            <li>
+              <span>Before</span>
+              <span>
+                Co-founded and led the Engineering Club at Gwinnett
+                Technical College
+              </span>
+            </li>
+          </ul>
+          <div className="home-actions">
+            <a className="btn" href="#work">
+              See my work
+            </a>
+            <Link className="more-link" href="/resume">
+              Resume →
+            </Link>
+          </div>
+        </div>
+        <div className="home-portrait">
           <Image
             src="/swayam-rathod.jpg"
             alt="Swayam Rathod"
-            width={88}
-            height={88}
-            className="avatar"
-            quality={95}
+            width={800}
+            height={800}
+            sizes="(max-width: 760px) 70vw, 440px"
             priority
           />
+        </div>
+      </section>
+
+      <section className="work" id="work">
+        <div className="work-head">
           <div>
-            <p className="eyebrow">Physics · Robotics · AI</p>
-            <h1 className="name-big">Swayam Rathod</h1>
+            <p className="work-kicker">01 · Humanoid robot, built solo</p>
+            <h2 className="work-title">Spookey</h2>
+          </div>
+          <div className="work-desc">
+            <p>
+              A roughly 4.5-foot humanoid I designed and built myself. I did
+              the frame, the 3D-printed shell, the custom circuit boards, the
+              wiring and the ROS 2 software. The long-term goal is stable
+              walking on two legs.
+            </p>
+            <div className="work-tags">
+              <span className="pill">ROS 2</span>
+              <span className="pill">Raspberry Pi</span>
+              <span className="pill">Custom PCBs (KiCad)</span>
+              <span className="pill">3D Printing</span>
+            </div>
+            <Link className="more-link" href="/projects">
+              How I built Spookey →
+            </Link>
           </div>
         </div>
+        <Strip photos={spookeyPhotos} />
+      </section>
 
-        <p className="lede">
-          I go by Sway. I&apos;m pursuing my Bachelor of Science in Physics
-          at Georgia State University with a strong background in
-          mechanical engineering and robotics. I build humanoid robots, and
-          I founded SwayForm to get hands-on robotics into
-          classrooms.
-        </p>
-
-        <p>
-          A lot of what I know comes from learning by actually making
-          things, breaking them, figuring out why they failed, and
-          rebuilding them better. My biggest project is Spookey, an
-          independently designed humanoid robot. I spent my freshman year of
-          college at Gwinnett Technical College (2025–2026), where I co-founded
-          and led the Engineering Club, and I&apos;m continuing my degree at
-          Georgia State University, expected to graduate December 2028.
-        </p>
-      </div>
-
-      <div className="card-grid">
-        <Link href="/about" className="card">
-          <div className="card-title">About me</div>
-          <div className="card-desc">
-            My background, education, skills, and the Engineering Club at
-            GTC.
+      <section className="work">
+        <div className="work-head">
+          <div>
+            <p className="work-kicker">02 · Robotics for classrooms</p>
+            <h2 className="work-title">SwayForm</h2>
           </div>
-        </Link>
-        <Link href="/projects" className="card">
-          <div className="card-title">Spookey</div>
-          <div className="card-desc">
-            The humanoid robot I&apos;ve designed and built solo since April
-            2025.
-          </div>
-        </Link>
-        <Link href="/swayform" className="card">
-          <div className="card-title">SwayForm</div>
-          <div className="card-desc">
-            Why I built it, what it does, and what it&apos;s for.
-          </div>
-        </Link>
-        <Link href="/contact" className="card">
-          <div className="card-title">Contact</div>
-          <div className="card-desc">
-            Email, LinkedIn, and GitHub — where to find me.
-          </div>
-        </Link>
-      </div>
-
-      <h2>In the news</h2>
-      <p>
-        In December 2026, Hypepotamus wrote a feature story about me and
-        SwayForm. Two newsletters and NewsBreak then shared it with their
-        readers.
-      </p>
-      <ul className="contact-list press-list">
-        {press.map((item) => (
-          <li key={item.outlet}>
-            <div className="label">
-              {item.outlet} · {item.detail}
+          <div className="work-desc">
+            <p>
+              The company I founded to bring hands-on robotics and AI to
+              middle and high schools. Students write Python in guided labs,
+              test it in simulation, and see it move S2, our classroom
+              humanoid.
+            </p>
+            <div className="work-tags">
+              <span className="pill">ROS 2 + Python</span>
+              <span className="pill">Upper-body humanoid</span>
+              <span className="pill">Classroom simulation</span>
             </div>
-            <a
-              className="value"
-              href={item.href}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              {item.title}
-            </a>
-          </li>
-        ))}
-      </ul>
+            <Link className="more-link" href="/swayform">
+              Why I built SwayForm →
+            </Link>
+          </div>
+        </div>
+        <Strip photos={swayformPhotos} />
+      </section>
+
+      <section className="work work-split">
+        <figure className="work-split-photo">
+          <Image
+            src="/blue-robot.jpg"
+            alt="Blue, a light blue 3D-printed robot with a round head, white eyes and speaker grilles, next to a laptop showing a chat with it"
+            width={1000}
+            height={1250}
+            sizes="(max-width: 760px) 100vw, 380px"
+          />
+        </figure>
+        <div className="work-desc">
+          <p className="work-kicker">03 · Desk companion robot</p>
+          <h2 className="work-title">Blue</h2>
+          <p>
+            A small, friendly robot I designed and 3D printed. It talks with
+            you through a Python voice assistant I wrote, with a polite,
+            slightly playful personality. Spookey is about movement and
+            balance. Blue is about conversation and character.
+          </p>
+          <div className="work-tags">
+            <span className="pill">Python voice assistant</span>
+            <span className="pill">3D Printing</span>
+          </div>
+          <Link className="more-link" href="/projects">
+            More on Blue →
+          </Link>
+        </div>
+      </section>
+
+      <section className="news">
+        <div>
+          <p className="work-kicker">
+            In the news · Hypepotamus · Dec 16, 2026
+          </p>
+          <a
+            className="news-headline"
+            href="https://www.hypepotamus.com/swayform-robotics-atlanta-startup/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            He Built Robots in High School. Now This GSU Student Wants To
+            Teach More Metro Atlanta Students Robotics In Their Classrooms.
+          </a>
+          <p className="news-by">Feature story by Maija Ehlinger</p>
+        </div>
+        <div>
+          <p className="work-kicker">Also shared by</p>
+          <ul className="news-list">
+            {alsoShared.map((item) => (
+              <li key={item.outlet}>
+                <a href={item.href} target="_blank" rel="noopener noreferrer">
+                  {item.outlet}
+                  <span>{item.detail}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <nav className="home-more" aria-label="More about me">
+        <Link href="/about">
+          About me <span>→</span>
+        </Link>
+        <Link href="/resume">
+          Resume <span>→</span>
+        </Link>
+        <Link href="/contact">
+          Contact <span>→</span>
+        </Link>
+      </nav>
     </div>
   );
 }
