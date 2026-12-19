@@ -431,6 +431,15 @@ blockquote {
   color: var(--accent);
 }
 
+.press-list {
+  margin-top: 20px;
+}
+
+.press-list .value {
+  display: block;
+  line-height: 1.45;
+}
+
 .btn {
   display: inline-block;
   font-size: 14px;

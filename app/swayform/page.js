@@ -86,6 +86,19 @@ export default function SwayForm() {
         simulation.
       </p>
 
+      <p>
+        Hypepotamus wrote about SwayForm in December 2026:{" "}
+        <a
+          className="link"
+          href="https://www.hypepotamus.com/swayform-robotics-atlanta-startup/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          He Built Robots in High School. Now This GSU Student Wants To Teach
+          More Metro Atlanta Students Robotics In Their Classrooms.
+        </a>
+      </p>
+
       <a
         className="btn"
         href="https://swayform.net"

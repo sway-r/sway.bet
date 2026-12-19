@@ -9,6 +9,34 @@ const profilePageJsonLd = {
   mainEntity: { "@id": `${SITE_URL}/#person` },
 };
 
+const press = [
+  {
+    outlet: "Hypepotamus",
+    detail: "Feature story by Maija Ehlinger · Dec 16, 2026",
+    title:
+      "He Built Robots in High School. Now This GSU Student Wants To Teach More Metro Atlanta Students Robotics In Their Classrooms.",
+    href: "https://www.hypepotamus.com/swayform-robotics-atlanta-startup/",
+  },
+  {
+    outlet: "Hype Newsletter",
+    detail: "Edition 1250 · Dec 16, 2026",
+    title: "The story went out to Hypepotamus newsletter readers.",
+    href: "https://www.hypepotamus.com/newsletter-edition-1250-swayform-herowear-proontech/",
+  },
+  {
+    outlet: "Rough Draft Atlanta",
+    detail: "Newsletter · Dec 17, 2026",
+    title: "Shared with readers of the Rough Draft Atlanta newsletter.",
+    href: "https://roughdraftatlanta.com/2026/12/17/trump-vetoes-epstein-bill/#:~:text=This%20GSU%20student%20wants%20to%20teach",
+  },
+  {
+    outlet: "NewsBreak",
+    detail: "Republished · Dec 16, 2026",
+    title: "Carried the Hypepotamus story on its news app.",
+    href: "https://www.newsbreak.com/news/5073674023162-he-built-robots-in-high-school-now-this-gsu-student-wants-to-teach-more-metro-atlanta-students-robotics-in-their-classrooms",
+  },
+];
+
 export const metadata = {
   title: "Swayam Rathod",
   alternates: { canonical: "/" },
@@ -85,6 +113,30 @@ export default function Home() {
           </div>
         </Link>
       </div>
+
+      <h2>In the news</h2>
+      <p>
+        In December 2026, Hypepotamus wrote a feature story about me and
+        SwayForm. Two newsletters and NewsBreak then shared it with their
+        readers.
+      </p>
+      <ul className="contact-list press-list">
+        {press.map((item) => (
+          <li key={item.outlet}>
+            <div className="label">
+              {item.outlet} · {item.detail}
+            </div>
+            <a
+              className="value"
+              href={item.href}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {item.title}
+            </a>
+          </li>
+        ))}
+      </ul>
     </div>
   );
 }
