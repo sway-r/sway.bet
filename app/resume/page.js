@@ -87,8 +87,9 @@ export default function Resume() {
             <div className="resume-entry-date">Expected transfer Fall 2027</div>
           </div>
           <div className="resume-entry-where">
-            B.S. in Physics · GPA 3.62/4.00
+            B.S. in Physics · GPA 4.02/4.00
           </div>
+          <div>Concentration: Computer Science · President's List, Fall 2026</div>
         </div>
 
         <h2>Technical Skills</h2>
@@ -199,9 +200,8 @@ export default function Resume() {
           <div className="resume-entry-where">Georgia State University</div>
           <ul>
             <li>
-              Lead BattleBots and VEX Robotics competition teams through
-              mechanical design, electronics integration, prototyping, and
-              preparation.
+              Led BattleBots competition teams through mechanical design,
+              electronics integration, prototyping, and preparation.
             </li>
           </ul>
         </div>
@@ -216,7 +216,7 @@ export default function Resume() {
           <ul>
             <li>
               Led mechanical, electrical, and programming teams in hands-on
-              robotics projects and prototype development.
+              engineering projects and prototype development.
             </li>
           </ul>
         </div>

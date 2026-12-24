@@ -112,7 +112,7 @@ export default function About() {
           </li>
           <li>
             <div className="when">Expected transfer Fall 2027</div>
-            <div className="what">Bachelor of Science in Physics — GPA 3.62/4.0</div>
+            <div className="what">Bachelor of Science in Physics — GPA 4.02/4.0</div>
             <div className="where">Georgia State University</div>
           </li>
           <li>
